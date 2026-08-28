@@ -1,5 +1,7 @@
 name: CI
 
+run-name: "CI Run (force_flake=${{ inputs.force_flake || '0' }})"
+
 on:
   push:
     branches: [main]
